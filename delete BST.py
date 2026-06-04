@@ -1,3 +1,5 @@
+#BST tree deleting a node
+
 class node:
     def __init__( self,val):
         self .data=val
@@ -24,3 +26,7 @@ root=insert(root,3)
 root=insert(root,28)
 print('Inorder:')
 inorder(root)
+
+
+# output:
+#Inorder: 3 4 28 54 72 89 98
